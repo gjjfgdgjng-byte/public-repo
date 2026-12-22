@@ -1,0 +1,10 @@
+# Maven
+target/
+
+# Local database settings and uploaded files
+/src/main/resources/db.properties
+/src/main/webapp/uploads/
+
+# Local IDE settings
+.idea/
+*.iml
